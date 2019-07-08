@@ -10,12 +10,12 @@ Users can't use certain features without logging in (creating chirps & likes)
 Logged in users can create business pages
 Users can view a list businesses
 Logged in users can edit existing business
-## 4. Search  (07/07/2019, 1 day)
-Logged in users can search for specific businesses
-Specific businesses can have their own type
-## 5. Reviews (07/08/2019, 3 days)
+## 4. Reviews (07/07/2019, 3 days)
 Users can look at specific business and write reviews, ratings and submit pictures
 Other users can see ratings and reviews but only edit their own
+## 5. Search  (07/010/2019, 1 day)
+Logged in users can search for specific businesses
+Specific businesses can have their own type
 ## 6. Map (07/11/2019, 1 day)
 Business are marked on a map
 ## 7. Production README (07/12/2019, 0.5 days)
